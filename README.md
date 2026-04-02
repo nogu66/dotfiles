@@ -15,6 +15,17 @@
 
 ## 初回セットアップ
 
+### このPCを基準機として使う場合
+
+```bash
+brew install chezmoi
+chezmoi init --source="$HOME/workspace/dotfiles"
+chezmoi diff
+chezmoi apply
+```
+
+適用前に `~/.zshrc.local` を作って、マシン固有の `PATH` や API key を逃がしておく前提です。
+
 ### このリポジトリを GitHub に置いたあと
 
 ```bash
@@ -51,4 +62,3 @@ chezmoi apply
 
 - `Ghostty` の設定ファイルは含めていますが、インストール方法は環境差があるため `Brewfile` には入れていません。
 - `~/.zshrc.local` は `chezmoi` 管理対象にしていません。必要なら各PCで個別に作成してください。
-# dotfiles

@@ -1,0 +1,14 @@
+# Machine-specific overrides.
+# Copy this file to ~/.zshrc.local on each PC and customize it there.
+
+export NODE_HOME="/opt/homebrew/opt/node"
+export PATH="$NODE_HOME/bin:$PATH"
+export PATH="$HOME/.codeium/windsurf/bin:$PATH"
+export PATH="$HOME/.local/bin:$PATH"
+export PATH="$HOME/.opencode/bin:$PATH"
+export PATH="$HOME/.antigravity/antigravity/bin:$PATH"
+export PATH="$HOME/Library/Python/3.9/bin:$PATH"
+
+# export LARRYBRAIN_API_KEY="replace-me"
+
+# alias claude-mem='bun "$HOME/.claude/plugins/cache/.../worker-service.cjs"'
