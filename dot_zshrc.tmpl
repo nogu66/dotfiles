@@ -1,5 +1,14 @@
 # Shared zsh config managed by chezmoi.
 
+# Make Homebrew-installed tools available even when the shell is not login.
+if ! command -v brew >/dev/null 2>&1; then
+  if [ -d /opt/homebrew/bin ]; then
+    export PATH="/opt/homebrew/bin:$PATH"
+  elif [ -d /home/linuxbrew/.linuxbrew/bin ]; then
+    export PATH="/home/linuxbrew/.linuxbrew/bin:$PATH"
+  fi
+fi
+
 if [ -d "$HOME/.zsh/completions" ]; then
   fpath=("$HOME/.zsh/completions" $fpath)
 fi
